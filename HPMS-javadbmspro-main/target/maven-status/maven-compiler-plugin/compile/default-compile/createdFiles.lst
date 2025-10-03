@@ -1,0 +1,11 @@
+com\mycompany\hpms\AddPatientServlet.class
+com\mycompany\hpms\DoctorRecordsServlet.class
+com\mycompany\hpms\LoginServlet.class
+com\mycompany\hpms\resources\JakartaEE8Resource.class
+com\mycompany\hpms\DeletePatientServlet.class
+com\mycompany\hpms\SearchPatientServlet.class
+com\mycompany\hpms\DBConnection.class
+com\mycompany\hpms\Doctor.class
+com\mycompany\hpms\Patient.class
+com\mycompany\hpms\JakartaRestConfiguration.class
+com\mycompany\hpms\PatientHistoryServlet.class
